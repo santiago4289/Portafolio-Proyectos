@@ -90,7 +90,7 @@ En la primera prueba, Tesseract fusionaba el texto de distintas columnas en una 
 
 | Mapa de detección inicial | Salida de consola inicial (`85.5%`) |
 | :---: | :---: |
-| ![Depuración Visual 1](01_Desarrollo_Software/02_OCR_Word/assets/Depuración Visual 1.png) | ![Resultados Depuración Visual 1](01_Desarrollo_Software/02_OCR_Word/assets/Resultados_Depuracion_Visual_1.png) |
+| ![Depuración Visual 1](01_Desarrollo_Software/02_OCR_Word/assets/Depuración Visual 1.png) | ![Resultados Depuración Visual 1](01_Desarrollo_Software/02_OCR_Word/assets/Resultados Depuración Visual 1.png) |
 
 ### 2. Iteraciones intermedias (`V2` y `V3`)
 
