@@ -96,7 +96,7 @@ Al aislar la cuadrícula y extraer cada celda por separado, se recuperó la estr
 
 | Segmentación híbrida (`debug V2`) | Cuadrícula refinada (`debug V3`) |
 | :---: | :---: |
-| ![Debug V2](assets/debug_v2.jpg) | ![Debug V3](assets/debug_v3.jpg) |
+| ![Debug V2](assets/debug_v2.png) | ![Debug V3](assets/debug_v3.png) |
 
 ### 3. Resultado final (`93.9%` de confianza global)
 
@@ -104,7 +104,7 @@ Con los filtros geométricos, polaridad adaptativa para encabezados oscuros y m�
 
 | Validación visual final (`debug Final`) | Salida de consola final (`93.9%`) |
 | :---: | :---: |
-| ![Debug Final](assets/debug_final.jpg) | ![Resultados Depuración Final](assets/resultados_depuracion_final.png) |
+| ![Debug Final](assets/debug_final.png) | ![Resultados Depuración Final](assets/resultados_depuracion_final.png) |
 
 
 ## Limitaciones conocidas
