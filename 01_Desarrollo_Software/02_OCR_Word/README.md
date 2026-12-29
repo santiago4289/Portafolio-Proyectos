@@ -90,7 +90,7 @@ En la primera prueba, Tesseract fusionaba el texto de distintas columnas en una 
 
 | Mapa de detección inicial | Salida de consola inicial (`85.5%`) |
 | :---: | :---: |
-| ![Depuración Visual 1](assets/depuracion_visual_1.png) | ![Resultados Depuración Visual 1](assets/resultados_depuracion_visual_1.png) |
+| ![Depuración Visual 1](assets/Depuracion_Visual_1.png) | ![Resultados Depuración Visual 1](assets/Resultados_Depuracion_Visual_1.png) |
 
 ### 2. Iteraciones intermedias (`V2` y `V3`)
 
@@ -98,7 +98,7 @@ Al aislar la cuadrícula y extraer cada celda por separado, se recuperó la estr
 
 | Segmentación híbrida (`debug V2`) | Cuadrícula refinada (`debug V3`) |
 | :---: | :---: |
-| ![Debug V2](assets/debug_v2.jpg) | ![Debug V3](assets/debug_v3.jpg) |
+| ![Debug V2](assets/debug_V2.jpg) | ![Debug V3](assets/debug_V3.jpg) |
 
 ### 3. Resultado final (`93.9%` de confianza global)
 
@@ -106,7 +106,7 @@ Con los filtros geométricos, polaridad adaptativa para encabezados oscuros y m�
 
 | Validación visual final (`debug Final`) | Salida de consola final (`93.9%`) |
 | :---: | :---: |
-| ![Debug Final](assets/debug_final.jpg) | ![Resultados Depuración Final](assets/resultados_depuracion_final.png) |
+| ![Debug Final](assets/debug_Final.jpg) | ![Resultados Depuración Final](assets/Resultados_Depuracion_Final.png) |
 
 ## Limitaciones conocidas
 
