@@ -13,8 +13,6 @@ Aplicación **local-first** en Python para extraer texto estructurado, encabezad
 
 ## Estructura del proyecto
 
-> **Dónde colocar las imágenes:** crea la subcarpeta `assets/` dentro de `01_Desarrollo_Software/OCR_Hibrido_Word/` y sube allí tus 6 capturas con estos nombres limpios (sin espacios ni tildes) para que los enlaces de Markdown funcionen correctamente en GitHub.
-
 ```text
 OCR_Hibrido_Word/
 ├── assets/
